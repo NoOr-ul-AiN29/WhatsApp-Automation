@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-05-30 15:21:50",
+    "phone": "923001234567",
+    "user_message": "test message",
+    "bot_reply": "test reply"
+  },
+  {
+    "timestamp": "2026-05-30 21:48:43",
+    "phone": "923447500555",
+    "user_message": "Hello",
+    "bot_reply": "👋 Hello! Welcome. How can I help you today? You can ask me anything from our FAQ!"
+  },
+  {
+    "timestamp": "2026-05-30 21:48:50",
+    "phone": "923447500555",
+    "user_message": "Location",
+    "bot_reply": "📍 We are located at:\n123 Main Street, Lahore, Pakistan.\nYou can also find us on Google Maps by searching 'Example Company Lahore'."
+  },
+  {
+    "timestamp": "2026-05-30 21:49:03",
+    "phone": "923447500555",
+    "user_message": "Timings?",
+    "bot_reply": "🕐 Our working hours are:\nMonday – Friday: 9 AM – 6 PM\nSaturday: 10 AM – 4 PM\nSunday: Closed"
+  }
+]
