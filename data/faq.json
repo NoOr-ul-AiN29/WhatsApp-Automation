@@ -1,1 +1,42 @@
-
+[
+  {
+    "keywords": ["hello", "hi", "hey", "greetings", "good morning", "good evening"],
+    "answer": "👋 Hello! Welcome. How can I help you today? You can ask me anything from our FAQ!"
+  },
+  {
+    "keywords": ["hours", "open", "opening", "timing", "schedule", "working hours"],
+    "answer": "🕐 Our working hours are:\nMonday – Friday: 9 AM – 6 PM\nSaturday: 10 AM – 4 PM\nSunday: Closed"
+  },
+  {
+    "keywords": ["price", "cost", "fee", "charges", "pricing", "rates", "how much"],
+    "answer": "💰 Our pricing depends on the service you need. Please visit our website or contact our sales team at sales@example.com for a detailed quote."
+  },
+  {
+    "keywords": ["location", "address", "where", "office", "place", "directions"],
+    "answer": "📍 We are located at:\n123 Main Street, Lahore, Pakistan.\nYou can also find us on Google Maps by searching 'Example Company Lahore'."
+  },
+  {
+    "keywords": ["contact", "phone", "call", "email", "reach", "support", "help"],
+    "answer": "📞 You can reach us at:\nPhone: +92-300-1234567\nEmail: support@example.com\nOr just reply here and we'll get back to you!"
+  },
+  {
+    "keywords": ["refund", "return", "money back", "cancel", "cancellation"],
+    "answer": "🔄 Our refund policy allows cancellations within 7 days of purchase. Please email refunds@example.com with your order ID and we'll process it within 3-5 business days."
+  },
+  {
+    "keywords": ["delivery", "shipping", "dispatch", "when will i receive", "order status"],
+    "answer": "🚚 Standard delivery takes 3-5 business days. Express delivery (1-2 days) is also available at an extra cost. You'll receive a tracking number once your order is dispatched."
+  },
+  {
+    "keywords": ["services", "products", "offer", "what do you", "what can you"],
+    "answer": "🛍️ We offer a wide range of services including:\n• Web Development\n• Mobile App Development\n• Digital Marketing\n• IT Consulting\nReply with any service name to learn more!"
+  },
+  {
+    "keywords": ["bye", "goodbye", "see you", "thanks", "thank you", "thx"],
+    "answer": "😊 Thank you for reaching out! Have a wonderful day. Feel free to message us anytime — we're always here to help! 👋"
+  },
+  {
+    "keywords": ["human", "agent", "real person", "talk to someone", "live agent"],
+    "answer": "🧑‍💼 I'm connecting you to a human agent. Please wait a moment... In the meantime, you can also call us at +92-300-1234567."
+  }
+]
